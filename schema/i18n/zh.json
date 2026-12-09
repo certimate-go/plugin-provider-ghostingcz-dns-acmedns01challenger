@@ -1,0 +1,7 @@
+{
+  "plugin.ghostingcz-dns.name": "G-Hosting",
+  "plugin.ghostingcz-dns.description": "通过 G-Hosting 完成 ACME DNS-01 验证。",
+  "plugin.ghostingcz-dns.access.login": "登录名",
+  "plugin.ghostingcz-dns.access.password": "密码",
+  "plugin.ghostingcz-dns.config.httpTimeout": "HTTP 超时"
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "ghostingcz-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "login",
+        "valueType": "text",
+        "labelKey": "plugin.ghostingcz-dns.access.login"
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.ghostingcz-dns.access.password",
+        "secret": true
+      }
+    ]
+  }
+}

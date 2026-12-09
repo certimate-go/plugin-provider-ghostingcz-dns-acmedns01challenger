@@ -1,0 +1,7 @@
+{
+  "plugin.ghostingcz-dns.name": "G-Hosting",
+  "plugin.ghostingcz-dns.description": "ACME DNS-01 via G-Hosting.",
+  "plugin.ghostingcz-dns.access.login": "Login",
+  "plugin.ghostingcz-dns.access.password": "Password",
+  "plugin.ghostingcz-dns.config.httpTimeout": "API request timeout in seconds"
+}

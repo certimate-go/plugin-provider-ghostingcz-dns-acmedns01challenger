@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "ghostingcz-dns",
+  "access_provider_type": "ghostingcz-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "ghostingcz-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.ghostingcz-dns.name",
+  "description": "ACME DNS-01 via G-Hosting."
+}
